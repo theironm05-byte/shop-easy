@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="480" viewBox="0 0 500 400">
+  <defs>
+    <linearGradient id="g_placeholder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#g_placeholder)"/>
+  <circle cx="250" cy="160" r="115" fill="#ffffff" opacity="0.10"/>
+  <ellipse cx="250" cy="264" rx="90" ry="12" fill="#000000" opacity="0.18"/>
+  <rect x="184" y="92" width="132" height="132" rx="20" fill="#fff" opacity="0.9"/><circle cx="222" cy="132" r="14" fill="#94a3b8"/><path d="M196 206l38-42 28 28 20-20 22 34z" fill="#64748b"/>
+  <text x="250" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="700">Product Image</text>
+  <text x="250" y="350" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" opacity="0.82">ShopEasy Store</text>
+</svg>
